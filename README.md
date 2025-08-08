@@ -40,16 +40,6 @@ It helps developers and DevOps engineers quickly understand the potential costs 
 
 ---
 
-## What is the "$13.88" price?
-
-This is an **estimated monthly cost** based on current Azure pricing for your resource configuration in the specified region. It is:
-
-- An approximation, **not a guaranteed exact billing amount**.
-- Based on publicly available retail prices and typical usage hours.
-- Useful for budgeting and early cost insight.
-
----
-
 ## Technologies used
 
 - **TypeScript:** For writing clean, type-safe JavaScript code.
